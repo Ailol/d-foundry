@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="760" viewBox="0 0 1200 760" role="img" aria-labelledby="title desc"><title id="title">D-Foundry — d'fieldzs</title><desc id="desc">Two directions, defined field and inference, connected by a conserved core. Biochain denotes provenance and continuity. Three programming formations below.</desc><defs>
+<linearGradient id="ink" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#A5BDD7"/><stop offset=".5" stop-color="#E5CF91"/><stop offset="1" stop-color="#B7AED6"/></linearGradient>
+<radialGradient id="aura"><stop stop-color="#829FBC" stop-opacity=".13"/><stop offset="1" stop-color="#000" stop-opacity="0"/></radialGradient>
+</defs>
+<rect width="1200" height="760" rx="20" fill="#000"/>
+<rect x="22" y="22" width="1156" height="716" rx="14" fill="none" stroke="#293343"/>
+<circle cx="600" cy="319" r="290" fill="url(#aura)"/>
+<g font-family="system-ui,sans-serif">
+<text x="60" y="67" fill="#829FBC" font-size="13" letter-spacing="4">D'FIELDZS / ROOT FIELD DEFINER</text>
+<text x="1140" y="67" text-anchor="end" fill="#E5CF91" font-size="15" letter-spacing="3">[= · ≡]</text>
+<text x="600" y="126" text-anchor="middle" fill="#DCE4EF" font-size="48" font-weight="500" letter-spacing="2">D-Foundry</text>
+<text x="600" y="161" text-anchor="middle" fill="#A5BDD7" font-size="17" letter-spacing="5">DIRECTIONAL FOUNDRY</text>
+<path d="M60 188 H1140" stroke="#293343"/>
+<g fill="none" stroke="url(#ink)" stroke-width=".8">
+<ellipse cx="600" cy="327" rx="145" ry="50" transform="rotate(0 600 327)" opacity=".25"/><ellipse cx="600" cy="327" rx="147" ry="51.8" transform="rotate(7.5 600 327)" opacity=".25"/><ellipse cx="600" cy="327" rx="149" ry="53.6" transform="rotate(15 600 327)" opacity=".25"/><ellipse cx="600" cy="327" rx="151" ry="55.4" transform="rotate(22.5 600 327)" opacity=".25"/><ellipse cx="600" cy="327" rx="153" ry="57.2" transform="rotate(30 600 327)" opacity=".25"/><ellipse cx="600" cy="327" rx="155" ry="59" transform="rotate(37.5 600 327)" opacity=".25"/><ellipse cx="600" cy="327" rx="157" ry="60.8" transform="rotate(45 600 327)" opacity=".25"/><ellipse cx="600" cy="327" rx="159" ry="62.6" transform="rotate(52.5 600 327)" opacity=".25"/><ellipse cx="600" cy="327" rx="161" ry="64.4" transform="rotate(60 600 327)" opacity=".25"/><ellipse cx="600" cy="327" rx="163" ry="66.2" transform="rotate(67.5 600 327)" opacity=".25"/><ellipse cx="600" cy="327" rx="165" ry="68" transform="rotate(75 600 327)" opacity=".25"/><ellipse cx="600" cy="327" rx="167" ry="69.8" transform="rotate(82.5 600 327)" opacity=".25"/><ellipse cx="600" cy="327" rx="169" ry="71.6" transform="rotate(90 600 327)" opacity=".25"/><ellipse cx="600" cy="327" rx="171" ry="73.4" transform="rotate(97.5 600 327)" opacity=".25"/><ellipse cx="600" cy="327" rx="173" ry="75.2" transform="rotate(105 600 327)" opacity=".25"/><ellipse cx="600" cy="327" rx="175" ry="77" transform="rotate(112.5 600 327)" opacity=".25"/><ellipse cx="600" cy="327" rx="177" ry="78.8" transform="rotate(120 600 327)" opacity=".25"/><ellipse cx="600" cy="327" rx="179" ry="80.6" transform="rotate(127.5 600 327)" opacity=".25"/><ellipse cx="600" cy="327" rx="181" ry="82.4" transform="rotate(135 600 327)" opacity=".25"/><ellipse cx="600" cy="327" rx="183" ry="84.2" transform="rotate(142.5 600 327)" opacity=".25"/><ellipse cx="600" cy="327" rx="185" ry="86" transform="rotate(150 600 327)" opacity=".25"/><ellipse cx="600" cy="327" rx="187" ry="87.80000000000001" transform="rotate(157.5 600 327)" opacity=".25"/><ellipse cx="600" cy="327" rx="189" ry="89.6" transform="rotate(165 600 327)" opacity=".25"/><ellipse cx="600" cy="327" rx="191" ry="91.4" transform="rotate(172.5 600 327)" opacity=".25"/>
+</g>
+<rect x="522" y="249" width="156" height="156" rx="78" fill="#05080C" stroke="#293343"/>
+<g transform="translate(600 327) scale(.86)"><g fill="none" stroke="url(#ink)" stroke-linecap="round" stroke-linejoin="round">
+<path d="M0 -67 L67 0 0 67 -67 0Z" stroke-width="1.4" opacity=".65"/>
+<path d="M-39 26 V-24 L-16 2 0 -18 16 2 V-25 M16 2 C51 -8 51 30 16 30 H0" stroke-width="4.2"/>
+<path d="M-46 -1 L0 -47 46 -1 M-46 1 L0 47 46 1" stroke-width=".8" opacity=".35"/>
+</g></g>
+<text x="600" y="430" text-anchor="middle" fill="#E5CF91" font-size="15" letter-spacing="4">mbips</text>
+<g fill="none" stroke-width="1.2">
+<path d="M262 316 H470 M458 309 L470 316 458 323" stroke="#A5BDD7"/>
+<path d="M938 340 H730 M742 333 L730 340 742 347" stroke="#B7AED6"/>
+<path d="M470 340 H262 M274 333 L262 340 274 347" stroke="#829FBC" opacity=".7"/>
+<path d="M730 316 H938 M926 309 L938 316 926 323" stroke="#E5CF91" opacity=".7"/>
+</g>
+<text x="155" y="305" text-anchor="middle" font-size="54" fill="#A5BDD7">=</text>
+<text x="155" y="344" text-anchor="middle" font-size="21" fill="#A5BDD7">defined field</text>
+<text x="155" y="369" text-anchor="middle" font-size="13" fill="#829FBC">Boundaries · admission</text>
+<text x="1045" y="305" text-anchor="middle" font-size="54" fill="#E5CF91">≡</text>
+<text x="1045" y="344" text-anchor="middle" font-size="21" fill="#E5CF91">inferrence</text>
+<text x="1045" y="369" text-anchor="middle" font-size="13" fill="#B7AED6">Expression · verification</text>
+<path d="M155 402 V460 H1045 V402" stroke="#293343" fill="none"/>
+<circle cx="600" cy="460" r="4" fill="#E5CF91"/>
+<text x="600" y="486" text-anchor="middle" font-size="14" letter-spacing="4" fill="#A5BDD7">BIOCHAIN · PROVENANCE &amp; CONTINUITY</text>
+<rect x="60" y="512" width="1080" height="143" rx="10" fill="#0D121E" stroke="#293343"/>
+<rect x="90" y="540" width="3" height="74" rx="1.5" fill="#A5BDD7"/><text x="106" y="558" fill="#A5BDD7" font-size="23">♻ spectrum</text><text x="106" y="584" fill="#DCE4EF" font-size="15">seconds · milli · mikro</text><text x="106" y="607" fill="#829FBC" font-size="14">Interakt’</text><rect x="450" y="540" width="3" height="74" rx="1.5" fill="#E5CF91"/><text x="466" y="558" fill="#E5CF91" font-size="23">♺ cell</text><text x="466" y="584" fill="#DCE4EF" font-size="15">elektrikal · nano · pico</text><text x="466" y="607" fill="#829FBC" font-size="14">Supercell / Supersekt</text><rect x="810" y="540" width="3" height="74" rx="1.5" fill="#B7AED6"/><text x="826" y="558" fill="#B7AED6" font-size="23">🔄 spektrum</text><text x="826" y="584" fill="#DCE4EF" font-size="15">pico · femto</text><text x="826" y="607" fill="#829FBC" font-size="14">SMN · discovery</text>
+<text x="600" y="636" text-anchor="middle" fill="#829FBC" font-size="12" letter-spacing="2">CONSERVED BASE · #0D121E</text>
+<text x="600" y="693" text-anchor="middle" fill="#E5CF91" font-size="19" letter-spacing="1">Break the type, not the proto.</text>
+<text x="600" y="716" text-anchor="middle" fill="#829FBC" font-size="12" letter-spacing="2">ONE MATHEMATICAL CORE · TWO DIRECTIONS · SEVEN STARS</text>
+</g></svg>
