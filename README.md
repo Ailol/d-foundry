@@ -1,4 +1,6 @@
 <div align="center">
-<img width="1800" height="693" alt="image" src="https://github.com/user-attachments/assets/f5b210ae-756c-447b-a745-a4e2f3633d55" />
+
+
+<img width="1672" height="941" alt="Cognitive Foundry_ Deep Space Mandala" src="https://github.com/user-attachments/assets/213317a9-4fce-4ea7-99a0-3dce3c7feea0" />
 
 </div>
