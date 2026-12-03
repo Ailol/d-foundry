@@ -6,3 +6,5 @@
 [Defined field](%5B%3D%20%C2%B7%20%E2%89%A1%5D/readme.md) · [Inference & folding](%5B%CE%A3%20%C2%B7%20%E2%89%A1%5D/readme.md) · [Field contract](d%27fieldzs/contract.md)
 
 One core. Two directions. Interakt’ on request.
+
+**Execution notation: OpenQASM 3.0 minimum.** [Field QASM](%5B%3D%20%C2%B7%20%E2%89%A1%5D/field.qasm) · [Interakt’ QASM](%5B%CE%A3%20%C2%B7%20%E2%89%A1%5D/fold.qasm)
