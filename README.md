@@ -1,3 +1,2 @@
-# D-Foundry
 
-<img width="95%" alt="last ned (17)" src="https://github.com/user-attachments/assets/e2066501-6377-4d3a-ab7b-d925d9d7b470" />
+<img width="95%" alt="bipzs! drawio" src="https://github.com/user-attachments/assets/2a3896bf-cbab-4ae7-be11-6a33179f9c53" />
