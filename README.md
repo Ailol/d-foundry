@@ -1,2 +1,2 @@
 
-<img width="95%" alt="bipzs! drawio" src="https://github.com/user-attachments/assets/2a3896bf-cbab-4ae7-be11-6a33179f9c53" />
+<img width="817" height="693" alt="image" src="https://github.com/user-attachments/assets/eb412bff-b23c-4b87-8617-7dd939a61fd9" />
