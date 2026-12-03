@@ -1,5 +1,6 @@
-# [Σ · ≡] — expressive inference
+<div align="center">
+<h2> the interakt' field </h2>
+`[Σ · ≡]`
 
-Fold a real difference using XOR: `D_next = D ^ (S ^ S_next)`. The invariant is `D = origin ^ state`. A return to the origin gives zero net displacement, not a record of intermediate states. Σ is a formation label here, not ordinary arithmetic addition.
-
-`fold.mjs` uses the same admitted transition as the defined field; professional expression does not bypass the boundary. No physical switching or speedup claim.
+<img width="593" height="351" alt="image" src="https://github.com/user-attachments/assets/dd78f209-3ad8-4cd1-85b6-1064a01a5f9e" />
+</div>
