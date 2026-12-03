@@ -1,4 +1,3 @@
 # D-Foundry
 
-<img width="95%" alt="last ned (16)" src="https://github.com/user-attachments/assets/29c2af26-aaab-4fb6-9b4e-5ca7ad5eeb17" />
-
+<img width="95%" alt="last ned (17)" src="https://github.com/user-attachments/assets/e2066501-6377-4d3a-ab7b-d925d9d7b470" />
